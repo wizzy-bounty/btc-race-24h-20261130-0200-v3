@@ -13,8 +13,10 @@
 
 import { createInterface } from "node:readline";
 
-const FEE = 0.0004;
-const SLIP = 0.0002;
+const FEE_BPS = 4;
+const SLIP_BPS = 2;
+const FEE = FEE_BPS / 10000;
+const SLIP = SLIP_BPS / 10000;
 const DEV_FIRST_BAR_T = 1795902540000;
 
 // Target BTC quantity by batch seq for the dev window (DP schedule).
